@@ -1,0 +1,36 @@
+
+export const lightColors = {
+  background: "#F5F7F2",
+  surface: "#FFFFFF",
+  surfaceElevated: "#FFFFFF",
+  primary: "#557D68",
+  primaryPressed: "#426653",
+  primarySoft: "#E7F0E8",
+  secondary: "#87A993",
+  text: "#20352B",
+  textSecondary: "#637369",
+  border: "#DCE5DC",
+  success: "#36845B",
+  warning: "#D69A3A",
+  error: "#C65353",
+  info: "#4387A5",
+  onPrimary: "#FFFFFF",
+};
+
+export const darkColors = {
+  background: "#14231B",
+  surface: "#1D3025",
+  surfaceElevated: "#263C2E",
+  primary: "#87A993",
+  primaryPressed: "#A2BBA7",
+  primarySoft: "#2E4737",
+  secondary: "#B8CDBB",
+  text: "#EDF4EE",
+  textSecondary: "#B5C7B9",
+  border: "#344B3C",
+  success: "#70BA8C",
+  warning: "#E5B65F",
+  error: "#E58A86",
+  info: "#80B8D0",
+  onPrimary: "#14231B",
+};
